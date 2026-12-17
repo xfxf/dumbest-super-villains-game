@@ -54,7 +54,7 @@ Try a jab up close, then tap kick as it connects. Cancel the launcher into your 
 
 Open [docs/index.html](docs/index.html) in a modern desktop browser, or serve the folder with `python -m http.server 8000 --directory docs` and open [localhost](http://localhost:8000/). No install or build step. Run `node --test tests/combat.cjs` for the combat suite.
 
-The simulation runs at 60 Hz. Canvas draws jointed fighters and effects over illustrated stages. Web Audio synthesizes the music and impacts. The browser keeps replay frames in memory. GitHub Pages serves the public game from `main` under `/docs`. Files there are publicly downloadable even though the repository is private.
+The simulation runs at 60 Hz. Canvas draws jointed fighters and effects over illustrated stages. Web Audio synthesizes the music and impacts. The browser keeps replay frames in memory. GitHub Pages serves the public game from `main` under `/docs`. The [source repository](https://github.com/xfxf/dumbest-super-villains-game) and game are both public.
 
 Original artwork was made with the built-in image generator. [Art prompts](ART.md) document the asset sources. Press Start 2P, Teko and Chakra Petch are bundled locally with their SIL Open Font Licenses.
 
