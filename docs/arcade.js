@@ -379,7 +379,9 @@ canvas.onpointerdown = (e) => {
     sound("go");
   }
 };
+const sourceLink = document.getElementById("source");
 window.onkeydown = (e) => {
+  if (e.target === sourceLink && e.key === "Enter") return;
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   let key = aliases[e.code] || e.code;
   if (["Space", "Slash", "Enter"].includes(e.code) || key.startsWith("Arrow"))
@@ -957,6 +959,8 @@ function playback() {
   hot(640, 360, 1280, 720, () => change(replayReturn));
 }
 function render() {
+  if (sourceLink.hidden !== (screen !== "home"))
+    sourceLink.hidden = screen !== "home";
   targets = [];
   if (screen === "home") home();
   else if (screen === "select") rosterScreen();

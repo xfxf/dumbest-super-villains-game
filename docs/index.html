@@ -6,7 +6,52 @@
     <title>Villain Brawl • The dumbest super villains</title>
     <meta
       name="description"
-      content="Old-world monsters vs. America's dumbest super villains. A satirical arcade fighter for one or two keyboards' worth of rage."
+      content="The Old Guard vs. USA’s Dumbest. Pick one of ten villains and battle the CPU or a friend on one keyboard."
+    />
+    <link
+      rel="canonical"
+      href="https://xfxf.github.io/dumbest-super-villains-game/"
+    />
+    <link
+      rel="alternate"
+      type="application/json+oembed"
+      title="Villain Brawl"
+      href="https://xfxf.github.io/dumbest-super-villains-game/oembed.json"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://xfxf.github.io/dumbest-super-villains-game/"
+    />
+    <meta property="og:title" content="Villain Brawl" />
+    <meta
+      property="og:description"
+      content="The Old Guard vs. USA’s Dumbest. Pick one of ten villains and battle the CPU or a friend on one keyboard."
+    />
+    <meta
+      property="og:image"
+      content="https://xfxf.github.io/dumbest-super-villains-game/title.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1672" />
+    <meta property="og:image:height" content="941" />
+    <meta
+      property="og:image:alt"
+      content="Villain Brawl. A decorated polar bear faces a deeply worried pig in broken sunglasses."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Villain Brawl" />
+    <meta
+      name="twitter:description"
+      content="The Old Guard vs. USA’s Dumbest. Pick one of ten villains and battle the CPU or a friend on one keyboard."
+    />
+    <meta
+      name="twitter:image"
+      content="https://xfxf.github.io/dumbest-super-villains-game/title.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Villain Brawl. A decorated polar bear faces a deeply worried pig in broken sunglasses."
     />
     <link
       rel="icon"
@@ -39,6 +84,7 @@
         font: 700 18px monospace;
       }
       main {
+        container-type: inline-size;
         position: relative;
         width: min(100vw, 177.77778dvh);
         aspect-ratio: 16/9;
@@ -60,6 +106,28 @@
         height: 100%;
         touch-action: manipulation;
       }
+      #source {
+        position: absolute;
+        right: 2%;
+        bottom: 2.5%;
+        padding: 0.55em 0.75em;
+        background: #090621e6;
+        color: white;
+        text-decoration: none;
+        font:
+          1.5cqw Tech,
+          sans-serif;
+        line-height: 1;
+      }
+      #source svg {
+        height: 0.8em;
+        margin-left: 0.35em;
+      }
+      #source:hover,
+      #source:focus-visible {
+        color: #ffdb3a;
+        outline: 2px solid currentColor;
+      }
       span {
         position: absolute;
         top: 49%;
@@ -76,6 +144,21 @@
         height="720"
         aria-label="Villain Brawl. Enter for arcade, V for versus, D for dossiers, H for controls. Keyboard required."
       ></canvas>
+      <a
+        id="source"
+        href="https://github.com/xfxf/dumbest-super-villains-game"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View source on GitHub (opens in new tab)"
+        >GITHUB<svg
+          aria-hidden="true"
+          viewBox="0 0 16 16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+        >
+          <path d="M2 14 14 2M4 2H14V12" /></svg
+      ></a>
     </main>
     <script src="roster.js"></script>
     <script src="fight.js"></script>
