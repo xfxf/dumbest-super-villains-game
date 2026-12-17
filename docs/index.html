@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Villain Brawl • The dumbest super villains</title>
+    <meta
+      name="description"
+      content="Old-world monsters vs. America's dumbest super villains. A satirical arcade fighter for one or two keyboards' worth of rage."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E"
+    />
+    <style>
+      @font-face {
+        font-family: Pixel;
+        src: url(press-start-2p.woff2);
+      }
+      @font-face {
+        font-family: Block;
+        src: url(teko.woff2);
+      }
+      @font-face {
+        font-family: Tech;
+        src: url(chakra-petch.woff2);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #060418;
+        display: grid;
+        place-items: center;
+        height: 100dvh;
+        overflow: hidden;
+        color: #ffda36;
+        font: 700 18px monospace;
+      }
+      main {
+        position: relative;
+        width: min(100vw, 177.77778dvh);
+        aspect-ratio: 16/9;
+        box-shadow: 0 0 12vh #37134491;
+      }
+      main:after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: repeating-linear-gradient(
+          transparent 0px 2px,
+          #05032215 2px 3px
+        );
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        touch-action: manipulation;
+      }
+      span {
+        position: absolute;
+        top: 49%;
+        width: 100%;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span>WARMING UP THE CABINET…</span
+      ><canvas
+        width="1280"
+        height="720"
+        aria-label="Villain Brawl. Enter for arcade, V for versus, D for dossiers, H for controls. Keyboard required."
+      ></canvas>
+    </main>
+    <script src="roster.js"></script>
+    <script src="fight.js"></script>
+    <script src="art.js"></script>
+    <script src="arcade.js"></script>
+  </body>
+</html>
